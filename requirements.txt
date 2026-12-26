@@ -1,0 +1,4 @@
+cotorch @ git+https://github.com/cotenthusiast/cotorch.git
+matplotlib
+numpy
+scikit-learn
