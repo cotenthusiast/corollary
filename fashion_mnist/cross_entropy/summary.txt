@@ -1,0 +1,14 @@
+seed  best accuracy  best epoch  final accuracy
+   0         0.8897          47          0.8845
+   1         0.8922          80          0.8897
+   2         0.8912          43          0.8866
+   3         0.8928          50          0.8867
+   4         0.8903          96          0.8885
+
+best accuracy:  mean 0.8912, std 0.0013
+final accuracy: mean 0.8872, std 0.0020
+std is the sample standard deviation
+
+cotorch 0.2.0
+commit 8273c7f1b570499124011390aea9d64ae6fc072f
+total training time 14.1 minutes
