@@ -1,4 +1,4 @@
-cotorch>=0.1.0
+cotorch>=0.2.0
 matplotlib
 numpy
 scikit-learn
